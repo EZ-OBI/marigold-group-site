@@ -1,0 +1,21 @@
+/* Amaeze colours. The layout comes from ../style.css; this file only changes the colours. */
+:root {
+  --brand: #861c17; --brand-hi: #b7342b; --brand-mid: #9e2620;
+  --accent: #ffffff; --accent-hi: #f6e4e1; --ink: #241614; --muted: #6b5652;
+  --focus: #1d7a38; --tint: #f9eceb; --on-brand: #f6dcd9; --on-brand-2: #efc9c5;
+  --deep: 58, 12, 9; --line: #e2d6d4;
+}
+.todo { color: #75625e; }
+.item-pic { background: #faf5f4; }
+.items li:hover > :first-child { border-color: #cbb0ac; }
+
+/* Hero: the Amaeze emblem on red, until there is a main photo */
+.hero { background: linear-gradient(115deg, var(--brand) 30%, var(--brand-hi)); }
+.hero::after { display: none; }
+.hero .todo { color: var(--on-brand); }
+.hero-emblem { position: absolute; top: 50%; right: max(var(--gut), calc((100% - 1360px) / 2 + var(--gut))); width: auto; height: 74%; transform: translateY(-50%); }
+@media (max-width: 1023px) { .hero-emblem { height: 56%; } }
+@media (max-width: 767px) {
+  .hero { padding-top: 2rem; }
+  .hero-emblem { position: static; height: 150px; margin-left: var(--gut); transform: none; }
+}

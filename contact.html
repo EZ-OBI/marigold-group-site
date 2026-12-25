@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Marigold</title>
+  <meta name="description" content="Contact Marigold Farming Tools (Nig.) Enterprises about products, sizes, quantities and prices.">
+  <!-- Keeps the unfinished site out of Google. Delete this line when every placeholder has been replaced. -->
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Contact | Marigold">
+  <meta property="og:description" content="Contact Marigold Farming Tools (Nig.) Enterprises about products, sizes, quantities and prices.">
+  <meta property="og:image" content="images/share.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="images/flower.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="menu-start.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="side"><span class="bars" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <a class="top-brand" href="index.html"><img src="images/marigold-logo-full.svg" alt="Marigold Farming Tools (Nig.) Enterprises, home" width="6140" height="1090"></a>
+    <a class="btn btn-brand top-cta" href="contact.html">Send an enquiry</a>
+  </header>
+
+  <nav class="side" id="side" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About us</a></li>
+      <li>
+        <button class="side-drop" type="button" aria-expanded="false" aria-controls="companies">Our companies<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <ul id="companies" hidden>
+          <li><a href="amaeze/index.html">Amaeze</a></li>
+          <li><a href="onejoy/index.html">OneJoy</a></li>
+        </ul>
+      </li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="shade" hidden></div>
+
+  <main id="main">
+    <section id="contact">
+      <div class="sec contact">
+        <div>
+          <h1>Contact us</h1>
+          <dl>
+            <div><dt>Phone</dt><dd><span class="todo">+234 000 000 0000</span></dd></div>
+            <div><dt>WhatsApp</dt><dd><span class="todo">+234 000 000 0000</span></dd></div>
+            <div><dt>Email</dt><dd><span class="todo">name@example.com</span></dd></div>
+            <div><dt>Address</dt><dd><span class="todo">Street, City, State</span></dd></div>
+            <div><dt>Open</dt><dd><span class="todo">Days and hours</span></dd></div>
+          </dl>
+        </div>
+        <!-- Put the WhatsApp number between the quotes: country code first, no + or spaces, e.g. 2348012345678 -->
+        <form class="form" id="enquiry" data-whatsapp="">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" autocomplete="name" required>
+          <label for="f-co">Company you want to reach</label>
+          <select id="f-co" name="company"><option>Marigold</option><option>Amaeze</option><option>OneJoy</option></select>
+          <label for="f-msg">What do you need?</label>
+          <textarea id="f-msg" name="message" rows="4" required></textarea>
+          <button class="btn btn-brand" type="submit">Send on WhatsApp</button>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span data-year>2026</span> Marigold Farming Tools (Nig.) Enterprises</p>
+    <p><span class="todo">RC or BN number</span></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
